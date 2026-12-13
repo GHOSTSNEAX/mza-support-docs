@@ -46,7 +46,7 @@ You are welcomme and happy to help you. You can close the post.
 You are welcomme and happy to help you. You can close the post.
 
 ## Minecraft server?
-There is no ETA officially stated by MZA squad for minecraft but keep looking in <#1412793281691258971> for more info.
+There is no ETA officially stated by MZA for minecraft but keep looking in <#1412793281691258971> for more info.
 
 ## Promoting discord server
 You cannot promote your discord server here without partnership, please refrain from promoting or strict actions will be taken by staff.
@@ -67,3 +67,12 @@ MZA is a server which is trying to create a gaming community where you can find 
 
 ## Gem
 To get gem role you have to put MZA server link in your bio or you can head over to <#1044507242831036418>
+
+## Who is the owner or founder?
+The owner/founder is mzathezayn and the co-owner/founder is sneax aka frost.
+
+## I don't have gif perms or I can't send gif
+To get gif perms instantly you can become a gem to learn more you can go here <#1044507242831036418>, but if you don't want to become a gem then you can reach level 30 aka real ones for gif perms.
+
+## Media perms attach files or pic perms
+Top get media perms instantly you can become a gem to learn more you can go here <#1044507242831036418>, but if you don't want to become a gem then you can reach level 40 aka VIP for pic perms.
