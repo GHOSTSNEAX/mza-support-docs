@@ -14,3 +14,6 @@ To apply for staff you can check this <#1456592602068685013>, you will find ever
 
 ## Issue
 What issue you are facing and kindly list it here properly.
+
+## Suggestion
+What suggestion you have?
