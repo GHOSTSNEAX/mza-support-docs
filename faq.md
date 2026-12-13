@@ -39,3 +39,14 @@ For complaints kindly head over to <#1096459622925217842> and make a complaint t
 ## Sponsorship
 For sponsorship kindly head over to <#1096459622925217842> and make a sponsorship ticket. Anything else you need help with?
 
+## Thank you
+You are welcomme and happy to help you. You can close the post.
+
+## Okay
+If anymore questions or anything please ask I will try my best to answer and if not you can close the post.
+
+## ok
+If anymore questions or anything please ask I will try my best to answer and if not you can close the post.
+
+## Ok
+If anymore questions or anything please ask I will try my best to answer and if not you can close the post.
