@@ -16,4 +16,4 @@ To apply for staff you can check this <#1456592602068685013>, you will find ever
 What issue you are facing and kindly list it here properly.
 
 ## Suggestion
-What suggestion you have?
+What suggestion you have? kindly list everything properly with all details that are necessary.
