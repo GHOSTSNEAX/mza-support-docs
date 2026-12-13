@@ -53,3 +53,6 @@ If anymore questions or anything please ask I will try my best to answer and if 
 
 ## Minecraft server?
 There is no ETA officially stated by MZA squad for minecraft but keep looking in <#1412793281691258971> for more info.
+
+## Promoting discord server
+You cannot promote your discord server here without partnership, please refrain from promoting or strict actions will be taken by staff.
