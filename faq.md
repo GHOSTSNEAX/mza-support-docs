@@ -62,5 +62,5 @@ MZA squad consists of 5 people,
 
 Anyone else claiming to be them don't believe kindly check the respective discord ids first before believing them.
 
-## What is the purpose of MZA squad?
-MZA squad are 5 boys trying to create a gaming community where you can find friends and anyone you are looking for so you won't be stuck in solo queue anymore!
+## What is the purpose of MZA?
+MZA is a server which is trying to create a gaming community where you can find friends and anyone you are looking for so you won't be stuck in solo queue anymore!
