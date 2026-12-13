@@ -50,3 +50,6 @@ If anymore questions or anything please ask I will try my best to answer and if 
 
 ## Ok
 If anymore questions or anything please ask I will try my best to answer and if not you can close the post.
+
+## Minecraft server?
+There is no ETA officially stated by MZA squad for minecraft but keep looking in <#1412793281691258971> for more info.
