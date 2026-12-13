@@ -17,3 +17,12 @@ What issue you are facing and kindly list it here properly.
 
 ## Suggestion
 What suggestion you have? kindly list everything properly with all details that are necessary.
+
+## Are there any requirements?
+Yes there are requirements and you can read them in the channel <#1456592602068685013>
+
+## Who can apply?
+Anyone can apply as long as they follow MZA rules and Discord TOS.
+
+## What do I need to qualify?
+For this information you can check <#1456592602068685013>. Anything else you need help with?
