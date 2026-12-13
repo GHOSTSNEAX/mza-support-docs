@@ -22,10 +22,20 @@ What suggestion you have? kindly list everything properly with all details that 
 Yes there are requirements and you can read them in the channel <#1456592602068685013>
 
 ## Who can apply?
-Anyone can apply as long as they follow MZA rules and Discord TOS.
+Anyone can apply as long as they follow MZA rules <#697632848001237092> and Discord TOS.
 
 ## What do I need to qualify?
 For this information you can check <#1456592602068685013>. Anything else you need help with?
 
 ## What are the requirements?
 Yes there are requirements and you can read them in the channel <#1456592602068685013>
+
+## Partnership
+For partnership kindly head over to <#1096459622925217842> and make a partnership ticket. Anything else you need help with?
+
+## Complaints
+For complaints kindly head over to <#1096459622925217842> and make a complaint ticket. Anything else you need help with?
+
+## Sponsorship
+For sponsorship kindly head over to <#1096459622925217842> and make a sponsorship ticket. Anything else you need help with?
+
