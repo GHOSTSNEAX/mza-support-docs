@@ -42,15 +42,6 @@ For sponsorship kindly head over to <#1096459622925217842> and make a sponsorshi
 ## Thank you
 You are welcomme and happy to help you. You can close the post.
 
-## Okay
-If anymore questions or anything please ask I will try my best to answer and if not you can close the post.
-
-## ok
-If anymore questions or anything please ask I will try my best to answer and if not you can close the post.
-
-## Ok
-If anymore questions or anything please ask I will try my best to answer and if not you can close the post.
-
 ## Minecraft server?
 There is no ETA officially stated by MZA squad for minecraft but keep looking in <#1412793281691258971> for more info.
 
