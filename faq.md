@@ -53,10 +53,15 @@ You cannot promote your discord server here without partnership, please refrain 
 
 ## MZA Squad?
 MZA squad consists of 5 people, 
-Zayn, discord username mzathezayn
-Sneax, discord username gr4m_ghost and other account the_fallen1000 **Main account is gr4m_ghost**
-Lala, discord username naumannadeem126
-Adil, discord username adil5423
-Vlad, discord username .dravok.
+
+- Zayn, discord username mzathezayn
+
+- Sneax, discord username gr4m_ghost and other account the_fallen1000 **Main account is gr4m_ghost**
+
+- Lala, discord username naumannadeem126
+
+- Adil, discord username adil5423
+
+- Vlad, discord username .dravok.
 
 Anyone else claiming to be them don't believe kindly check the respective discord ids first before believing them.
