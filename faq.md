@@ -50,3 +50,13 @@ There is no ETA officially stated by MZA squad for minecraft but keep looking in
 
 ## Promoting discord server
 You cannot promote your discord server here without partnership, please refrain from promoting or strict actions will be taken by staff.
+
+## MZA Squad?
+MZA squad consists of 5 people, 
+Zayn, discord username mzathezayn
+Sneax, discord username gr4m_ghost and other account the_fallen1000 **Main account is gr4m_ghost**
+Lala, discord username naumannadeem126
+Adil, discord username adil5423
+Vlad, discord username .dravok.
+
+Anyone else claiming to be them don't believe kindly check the respective discord ids first before believing them.
