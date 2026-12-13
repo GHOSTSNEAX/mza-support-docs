@@ -26,3 +26,6 @@ Anyone can apply as long as they follow MZA rules and Discord TOS.
 
 ## What do I need to qualify?
 For this information you can check <#1456592602068685013>. Anything else you need help with?
+
+## What are the requirements?
+Yes there are requirements and you can read them in the channel <#1456592602068685013>
