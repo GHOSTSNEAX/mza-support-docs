@@ -76,3 +76,9 @@ To get gif perms instantly you can become a gem to learn more you can go here <#
 
 ## Media perms attach files or pic perms
 Top get media perms instantly you can become a gem to learn more you can go here <#1044507242831036418>, but if you don't want to become a gem then you can reach level 40 aka VIP for pic perms.
+
+## What is mza bot or mza bot
+It is designed to help the server and help the MZA members.
+
+## I don't have perms
+Please be specific about what perms you are talking about
