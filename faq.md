@@ -52,15 +52,17 @@ There is no ETA officially stated by MZA for minecraft but keep looking in <#141
 You cannot promote your discord server here without partnership, please refrain from promoting or strict actions will be taken by staff.
 
 ## MZA Squad?
-MZA squad consists of 5 people, 
+Official MZA Squad Members
 
-- Zayn, discord username mzathezayn
-- Sneax, discord username gr4m_ghost and other account the_fallen1000 **Main account is gr4m_ghost**
-- Lala, discord username naumannadeem126
-- Adil, discord username adil5423
-- Vlad, discord username .dravok.
+MZA Squad currently consists of the following five members:
 
-Anyone else claiming to be them don't believe kindly check the respective discord ids first before believing them.
+1. **Zayn** — `mzathezayn`
+2. **Sneax** — `gr4m_ghost` (Main Account) | `the_fallentOo0` (Alternate Account)
+3. **Lala** — `naumannadeem126`
+4. **Adil** — `adil5423`
+5. **Vlad** — `dravok`
+
+**Important:** Please be cautious of anyone else claiming to be a member of MZA Squad. Always verify their Discord username and, more importantly, their Discord User ID before trusting or engaging with them. Do not assume someone is affiliated with MZA Squad based on their display name or claims alone.
 
 ## What is the purpose of MZA?
 MZA is a server which is trying to create a gaming community where you can find friends and anyone you are looking for so you won't be stuck in solo queue anymore!
