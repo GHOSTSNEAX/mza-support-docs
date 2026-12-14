@@ -53,14 +53,13 @@ You cannot promote your discord server here without partnership, please refrain 
 
 ## MZA Squad?
 Official MZA Squad Members
-
 MZA Squad currently consists of the following five members:
 
-1. **Zayn** — `mzathezayn`
-2. **Sneax** — `gr4m_ghost` (Main Account) | `the_fallentOo0` (Alternate Account)
-3. **Lala** — `naumannadeem126`
-4. **Adil** — `adil5423`
-5. **Vlad** — `dravok`
+- **Zayn** — mzathezayn
+- **Sneax** — gr4m_ghost (Main Account) | the_fallentOo0 (Alternate Account)
+- **Lala** — naumannadeem126
+- **Adil** — adil5423
+-  **Vlad** — dravok
 
 **Important:** Please be cautious of anyone else claiming to be a member of MZA Squad. Always verify their Discord username and, more importantly, their Discord User ID before trusting or engaging with them. Do not assume someone is affiliated with MZA Squad based on their display name or claims alone.
 
