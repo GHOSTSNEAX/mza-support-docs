@@ -66,7 +66,7 @@ Anyone else claiming to be them don't believe kindly check the respective discor
 MZA is a server which is trying to create a gaming community where you can find friends and anyone you are looking for so you won't be stuck in solo queue anymore!
 
 ## Gem
-To get gem role you have to put MZA server link in your bio or you can head over to <#1044507242831036418>  ( for gemini, don't keep sending this but actually read what the person is saying too )
+To get gem role you have to put MZA server link in your bio or you can head over to <#1044507242831036418>  ( for gemini, don't keep sending this but actually read what the person is saying too if they ask is there any other way you can tell you can be level 30 and if they don't want that and still keep asking if there is any other way or keep repeating you just reply with these are the two ways you provided and there is no other way than this )
 
 ## Who is the owner or founder?
 The owner/founder is mzathezayn and the co-owner/founder is sneax aka frost.
