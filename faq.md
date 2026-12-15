@@ -55,8 +55,8 @@ You cannot promote your discord server here without partnership, please refrain 
 Official MZA Squad Members
 MZA Squad currently consists of the following five members:
 
-**Zayn**  mzathezayn
-**Sneax**  gr4m_ghost (Main Account) | the_fallentOo0 (Alternate Account)
+**Zayn** mzathezayn
+**Sneax** gr4m_ghost (Main Account) | the_fallentOo0 (Alternate Account)
 **Lala** naumannadeem126
 **Adil** adil5423
 **Vlad** dravok
