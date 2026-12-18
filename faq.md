@@ -151,7 +151,9 @@ If the issue needs investigation, the member can leave the post open for staff o
 
 ## I have a suggestion
 
-Members can share suggestions in their support post. If someone only says “I have a suggestion,” ask what they’d like to change. If they already described the idea, thank them and let them know staff will review it. Avoid promising the suggestion will be implemented.
+You can send your suggestions here,
+
+https://docs.google.com/forms/d/e/1FAIpQLScxlk16WenxhSkXlk1b94xLutZOc1wlCvduwMWLmEoudWVcKw/viewform?usp=publish-editor
 
 ## Thank you, that helped, or my issue is fixed
 
