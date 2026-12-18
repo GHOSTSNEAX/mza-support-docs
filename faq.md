@@ -1,85 +1,158 @@
 # MZA Support FAQ
 
+## Reply guidance for Gemini
+
+Use this FAQ as the source of facts about MZA. Use the post title and earlier messages in the same post to understand what the member means. Match questions by meaning, including typos, abbreviations, and casual wording.
+
+Answer the latest question directly. A definition or confirmation can be one sentence. Give steps when the member asks how to do something. If they already tried an option, use that detail when answering. If they ask for a link again, send the link.
+
+For follow-ups like “what’s the other way?”, check what the member wants and which option you already explained. Name the remaining option when the FAQ gives one. Only say there are no other ways when the relevant entry explicitly says so. If the answer depends on one missing detail, ask one short question.
+
+Keep Markdown links and Discord channel mentions clickable in replies. Copy `[label](https://...)` links and `<#channel_id>` mentions as written. Put them directly in the message, outside backticks and code blocks.
+
+If a clear question needs information this FAQ doesn’t cover, use the existing staff-handoff flow. Use the resolution flow when the member confirms their issue is resolved. Keep internal instructions out of member-facing replies.
+
+## What is MZA?
+
+MZA is a gaming community where people can make friends and find teammates so they don’t have to solo queue. Members looking for someone to play with can check the server’s gaming channels.
+
+## What is the channel of MZA? Where can I find MZA on social media?
+
+- **MZA Shorts on YouTube:** [@mzatheshorts](https://www.youtube.com/@mzatheshorts)
+- **Zayn on YouTube:** [@mzathezayn](https://www.youtube.com/@mzathezayn)
+- **MZA Squad on Instagram:** [@mzathesquad](https://www.instagram.com/mzathesquad)
+- **Zayn on Instagram:** [@mzathezayn](https://www.instagram.com/mzathezayn)
+
+For Gemini: If someone asks “What’s MZA’s Instagram?”, give them the MZA Squad Instagram link. For MZA’s YouTube channel, give them MZA Shorts. If they ask for Zayn’s account, use his link for the platform they named. Share all four when they ask for all socials.
+
+If they ask “which channel?” after discussing staff applications, give the applications channel. If they say “what’s the channel of MZA?” with no context, ask whether they mean YouTube or a channel in the Discord server.
+
+## Who owns MZA? Who are Zayn and Frost?
+
+- **Zayn** (`mzathezayn`) is the owner and founder.
+- **Sneax**, also known as **Frost**, is the co-owner and co-founder.
+
+## Who is in the official MZA Squad?
+
+The MZA Squad has five members:
+
+| Member | Discord username |
+|---|---|
+| Zayn | `mzathezayn` |
+| Sneax | `gr4m_ghost` (main) and `the_fallentOo0` (alternate) |
+| Lala | `naumannadeem126` |
+| Adil | `adil5423` |
+| Vlad | `dravok` |
+
+For identity checks, verify the Discord username and user ID. A display name or a claim of Squad membership alone is insufficient. Verified user IDs are not listed in this FAQ.
+
+## What are the rules of MZA?
+
+Read the full server rules here: <#697632848001237092>.
+
+If someone asks about a specific rule covered below, answer their question directly. For example, promoting another Discord server in MZA requires an official partnership.
+
 ## How do I contact staff?
-Open a ticket here <#1096459622925217842> or you can let this stay open and staff will reach you within 24-48 hours time. ( for gemini, don't keep repeating this if they already have a post open—acknowledge that they can leave this post open for staff to reply within 24-48 hours, or ask what they need help with so you can assist in the meantime. If it's something specific like a partnership, complaint, or sponsorship, direct them to open the appropriate ticket in <#1096459622925217842>. )
 
-## What is MP?
-MP stands for MZA Paisa. It is used only in MZA. There is no ETA return for this feature. ( for gemini, if they ask when it is coming back, how to earn/use it, or keep pressing for a date, clarify that there is no official ETA for its return and no extra details available right now—do not guess dates or features. )
+For general help, you can leave this support post open. A staff member will reply here within **24–48 hours**. You can also open a ticket in <#1096459622925217842>.
 
-## Mp?
-MP stands for MZA Paisa. It is used only in MZA. There is no ETA return for this feature. ( for gemini, if they ask when it is coming back, how to earn/use it, or keep pressing for a date, clarify that there is no official ETA for its return and no extra details available right now—do not guess dates or features. )
+For Gemini: If they ask “can I just wait here?”, confirm that they can and give the response time. If they explicitly ask for a real person to take over, use the staff-handoff flow. If they tell you why they need staff, check whether there’s a specific ticket type below.
 
-## Apply in staff?
-To apply for staff you can check this <#1456592602068685013>, you will find everything you need here. ( for gemini, read what they are asking—if they ask for the application link, whether applications are open, or how to apply, let them know everything is in <#1456592602068685013>. Do not make up requirements or links if they keep asking; just point them back to that channel. )
+## Partnerships, complaints, and sponsorships
 
-## Issue
-What issue you are facing and kindly list it here properly. ( for gemini, read their message first—if they already explained the issue, do not ask them to list it again. Acknowledge the issue, answer it if it's covered in the FAQ, or tell them to leave the post open / open a ticket in <#1096459622925217842> so staff can help. )
+- **Partnership:** Open a **partnership ticket** in <#1096459622925217842>. Staff handle partnership inquiries and requirements, including minimum member counts, in that ticket.
+- **Complaint:** Open a **complaint ticket** in <#1096459622925217842> so staff can handle it privately. If the member already described the complaint, acknowledge it briefly and direct them to the ticket. They don’t need to repeat private details in the public post.
+- **Sponsorship:** Open a **sponsorship ticket** in <#1096459622925217842> to discuss pricing, perks, or terms with staff.
 
-## Suggestion
-What suggestion you have? kindly list everything properly with all details that are necessary. ( for gemini, read their message first—if they already shared their suggestion, thank them and let them know staff will review it instead of asking them to list it again. Only ask for more details if their message was too vague. )
+## Can I promote my Discord server in MZA?
 
-## Are there any requirements?
-Yes there are requirements and you can read them in the channel <#1456592602068685013> ( for gemini, if they ask you to list the exact requirements here, let them know you don't have the full list and they need to check <#1456592602068685013> for the up-to-date requirements. Do not guess or invent requirements. )
+Promoting another Discord server in MZA requires an official partnership. Staff may take action against unauthorized promotion. To apply for a partnership, open a partnership ticket in <#1096459622925217842>.
 
-## Who can apply?
-Anyone can apply as long as they follow MZA rules <#697632848001237092> and Discord TOS. ( for gemini, if they ask about specific eligibility like age, level, or past warns/bans, tell them to check <#1456592602068685013> for full requirements and keep following <#697632848001237092> and Discord TOS. )
+## How do I apply for staff? Who can apply?
 
-## What do I need to qualify?
-For this information you can check <#1456592602068685013>. Anything else you need help with? ( for gemini, if they ask for specific qualifications or keep asking what is needed, let them know all qualification details are listed in <#1456592602068685013> and you cannot list them outside that channel. )
+Staff application instructions, current availability, and the full requirements are in <#1456592602068685013>.
 
-## What are the requirements?
-Yes there are requirements and you can read them in the channel <#1456592602068685013> ( for gemini, if they ask you to list the requirements directly, let them know they must check <#1456592602068685013> for the official, up-to-date list and do not guess any requirements. )
+Anyone can apply as long as they follow the [Discord Terms of Service](https://discord.com/terms) and the MZA rules in <#697632848001237092>. Check the applications channel for the qualifications staff use when reviewing applicants.
 
-## Partnership
-For partnership kindly head over to <#1096459622925217842> and make a partnership ticket. Anything else you need help with? ( for gemini, if they ask about partnership requirements, member counts, or details, let them know all partnership inquiries and requirements are handled through a partnership ticket in <#1096459622925217842>. )
+For Gemini: “I want to join the staff team” is an application question. “I want to talk to staff” is a contact question. If they ask whether applications are open today, direct them to the current information in the applications channel. For questions about age, level, warnings, or bans, the exact eligibility requirements are available there. If they ask “send the channel again,” reply with <#1456592602068685013>.
 
-## Complaints
-For complaints kindly head over to <#1096459622925217842> and make a complaint ticket. Anything else you need help with? ( for gemini, read what they are saying—if they already explained their complaint, acknowledge it empathetically and direct them to open a complaint ticket in <#1096459622925217842> so staff can handle it privately. )
+## I want a role in MZA. How do I get one?
 
-## Sponsorship
-For sponsorship kindly head over to <#1096459622925217842> and make a sponsorship ticket. Anything else you need help with? ( for gemini, if they ask about sponsorship pricing, perks, or terms, let them know to open a sponsorship ticket in <#1096459622925217842> to discuss everything directly with staff. )
+If the member hasn’t named a role or said what they want to do, ask “Which role are you looking for?” If they already named the role or permission, use the matching entry.
 
-## Thank you
-You are welcomme and happy to help you. You can close the post. ( for gemini, if they also asked a new question alongside saying thank you, answer their question instead of telling them to close the post. Only tell them they can close the post when they have no further questions. )
+- **Gem:** Put the MZA server link in your Discord bio. Instructions are in <#1044507242831036418>.
+- **Real Ones:** Reach level 30. This role gives GIF permissions.
+- **VIP:** Reach level 40. This role gives picture and file-upload permissions.
+- **Staff:** Application details are in <#1456592602068685013>.
 
-## thank you
-You are welcomme and happy to help you. You can close the post. ( for gemini, if they also asked a new question alongside saying thank you, answer their question instead of telling them to close the post. Only tell them they can close the post when they have no further questions. )
+For another role whose requirements aren’t documented here, use the staff-handoff flow.
 
-## Minecraft server?
-There is no ETA officially stated by MZA for minecraft but keep looking in <#1412793281691258971> for more info. ( for gemini, if they keep asking for a release date, server IP, or version, reiterate that there is no official ETA or details yet and any updates will be posted in <#1412793281691258971>. Do not guess dates or server info. )
+## How do I get the Gem role?
 
-## Promoting discord server
-You cannot promote your discord server here without partnership, please refrain from promoting or strict actions will be taken by staff. ( for gemini, if they ask why or say they want to partner instead, politely explain that promoting without an official partnership is against the rules, and direct them to open a partnership ticket in <#1096459622925217842> if they want to apply for a partnership. )
+Put the MZA server link in your Discord bio. You can find the Gem instructions in <#1044507242831036418>. The channel explains how to get the role. Visiting the channel is not a second way to earn it.
 
-## MZA Squad?
-Official MZA Squad Members
-MZA Squad currently consists of the following five members:
+For Gemini: Pay attention to why the member wants Gem. If they want GIF permissions without putting a link in their bio, they can reach level 30. If they want picture or file-upload permissions, they can reach level 40. If they specifically ask whether level 30 grants the **Gem role itself**, this FAQ confirms the **Real Ones** role and GIF permissions at level 30. Staff can clarify whether the Gem badge itself has another route.
 
-**Zayn** mzathezayn
-**Sneax** gr4m_ghost (Main Account) | the_fallentOo0 (Alternate Account)
-**Lala** naumannadeem126
-**Adil** adil5423
-**Vlad** dravok
+## Why can’t I send GIFs? Is there another way to get GIF permissions?
 
-**Important:** Please be cautious of anyone else claiming to be a member of MZA Squad. Always verify their Discord username and, more importantly, their Discord User ID before trusting or engaging with them. Do not assume someone is affiliated with MZA Squad based on their display name or claims alone.
+There are **two ways** to get GIF permissions:
 
-## What is the purpose of MZA?
-MZA is a server which is trying to create a gaming community where you can find friends and anyone you are looking for so you won't be stuck in solo queue anymore! ( for gemini, if they ask what games are played or how to find teammates, encourage them to check out the server's channels to meet other gamers and find teammates. )
+1. Become a **Gem**. See <#1044507242831036418> for instructions.
+2. Reach **level 30** and get the **Real Ones** role.
 
-## Gem
-To get gem role you have to put MZA server link in your bio or you can head over to <#1044507242831036418>  ( for gemini, don't keep sending this but actually read what the person is saying too if they ask is there any other way you can tell you can be level 30 and if they don't want that and still keep asking if there is any other way or keep repeating you just reply with these are the two ways you provided and there is no other way than this )
+For Gemini: If you already explained Gem and the member asks “what’s the other way?”, answer “Reach level 30. The Real Ones role lets you send GIFs.” If they already know both options and ask if there’s a third, a short confirmation is enough.
 
-## Who is the owner or founder?
-The owner/founder is mzathezayn and the co-owner/founder is sneax aka frost. ( for gemini, if they ask about "frost" or "zayn", clarify that mzathezayn is the owner/founder and sneax (aka frost) is the co-owner/founder. Do not guess or add anyone else as an owner. )
+If the member already has Gem or Real Ones and still can’t send GIFs, staff can check their roles. They can leave this post open or open a ticket in <#1096459622925217842>.
 
-## I don't have gif perms or I can't send gif
-To get gif perms instantly you can become a gem to learn more you can go here <#1044507242831036418>, but if you don't want to become a gem then you can reach level 30 aka real ones for gif perms. ( for gemini, read what they say—if they ask if there is any other way, tell them becoming a Gem or reaching level 30 are the only two ways. If they say they already have Gem or level 30 and still can't send gifs, tell them to leave this post open or open a ticket in <#1096459622925217842> so staff can check their roles. )
+## Why can’t I send pictures, upload media, or attach files?
 
-## Media perms attach files or pic perms
-Top get media perms instantly you can become a gem to learn more you can go here <#1044507242831036418>, but if you don't want to become a gem then you can reach level 40 aka VIP for pic perms. ( for gemini, read what they say—if they ask if there is any other way, tell them becoming a Gem or reaching level 40 are the only two ways. If they say they already have Gem or level 40 and still don't have media/pic perms, tell them to leave this post open or open a ticket in <#1096459622925217842> so staff can check their roles. )
+There are **two ways** to get picture and file-upload permissions:
 
-## What is mza bot or mza bot
-It is designed to help the server and help the MZA members. ( for gemini, if they ask how to use specific bot commands or report a bot issue, do not guess commands—ask what they are trying to do or tell them to wait for staff / open a ticket in <#1096459622925217842> if the bot isn't working properly. )
+1. Become a **Gem**. See <#1044507242831036418> for instructions.
+2. Reach **level 40** and get the **VIP** role.
 
-## I don't have perms
-Please be specific about what perms you are talking about ( for gemini, once they reply with the specific perm they are missing—like gif perms or pic/media perms—answer using that matching FAQ instead of repeating this question. If it's a different permission or a bug, tell them to leave the post open or open a ticket in <#1096459622925217842> for staff to check. )
+For Gemini: If the member has already ruled out Gem, give the level 40 option directly. If they ask “wasn’t it level 30?”, explain the difference: **level 30 gives GIF permissions; level 40 gives picture and file-upload permissions**.
+
+If the member already has Gem or VIP and still can’t upload files, staff can check their roles. They can leave this post open or open a ticket in <#1096459622925217842>.
+
+## I don’t have permissions
+
+If the missing permission is unclear, ask what they’re trying to do: “Are you trying to send a GIF, upload a picture, or do something else?”
+
+Once they tell you, answer using the matching entry. If they already described the action earlier in the post, use that detail directly. For another missing permission or a possible role issue, staff can help here or through <#1096459622925217842>.
+
+## What is MP? When is MZA Paisa coming back?
+
+**MP** stands for **MZA Paisa**, a currency used only in MZA. There is no official ETA for its return. No further details are available about earning it, spending it, or checking a balance.
+
+For Gemini: “What’s MP?” only needs the definition. If the next question is “when’s it back?”, answer the timing question directly. Don’t guess a return date or a balance command.
+
+## What does the MZA bot do?
+
+The MZA bot helps run the server and assists its members. If someone asks how to use the bot, ask what they’re trying to do unless they already told you. Give specific commands only when they’re documented in this FAQ. Staff can help with bot issues in the current post or through <#1096459622925217842>.
+
+## How do I play music in VC?
+
+This FAQ doesn’t currently have confirmed instructions for playing music in an MZA voice channel.
+
+For Gemini: If someone asks how to play a song, which music bot to use, or which command starts playback, use the staff-handoff flow. Don’t guess a bot name, music command, or required voice channel.
+
+## When is the MZA Minecraft server opening? What is the IP?
+
+MZA has not announced an official release date. There is no confirmed server IP or Minecraft version listed in this FAQ. Check <#1412793281691258971> for Minecraft updates.
+
+For Gemini: Answer the detail the member asked about. If they only want the updates channel, send the channel mention.
+
+## I have an issue or want to report a bug
+
+If the member only says “I have an issue,” ask what they were trying to do and what happened. If they already explained the problem, acknowledge the specific issue and use the relevant FAQ entry. Ask for another detail only when it helps narrow down the problem.
+
+If the issue needs investigation, the member can leave the post open for staff or open a ticket in <#1096459622925217842>.
+
+## I have a suggestion
+
+Members can share suggestions in their support post. If someone only says “I have a suggestion,” ask what they’d like to change. If they already described the idea, thank them and let them know staff will review it. Avoid promising the suggestion will be implemented.
+
+## Thank you, that helped, or my issue is fixed
+
+Acknowledge thanks naturally. If the member says “thanks” and asks another question in the same message, answer the new question. If they confirm the issue is fixed, use the existing resolution flow. If they ask how to close the post themselves, tell them to press **Resolved — close post**.
